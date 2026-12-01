@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ömer Tevfik Çetintaş · Pure Mathematics &amp; Formal Verification (tevfik.org.tr)</title>
+  <meta name="description" content="Official research homepage of Ömer Tevfik Çetintaş (Istanbul, ORCID 0009-0003-2977-6048): zero-native_decide Lean 4.29.0 / Mathlib formalization, modular periodicity, Pierpont primes, and fail-closed epistemic verification.">
+  <meta name="citation_title" content="The Multiplicative Order of 2 at Primes 3·2^n + 1: Quadratic, Cubic, and Quartic Residue Criteria Along the Pierpont Strip and Fermat-Divisor Reductions">
+  <meta name="citation_author" content="Çetintaş, Ömer Tevfik">
+  <meta name="citation_publication_date" content="2026/11/30">
+  <meta name="citation_doi" content="10.5281/zenodo.24698061">
+  <meta name="citation_pdf_url" content="https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf">
+  <link rel="canonical" href="https://tevfik.org.tr/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://tevfik.org.tr/#person",
+        "name": "Ömer Tevfik Çetintaş",
+        "alternateName": ["Ömer Çetintaş", "Omer Tevfik Cetintas"],
+        "url": "https://tevfik.org.tr/",
+        "email": "mailto:contact@tevfik.org.tr",
+        "sameAs": [
+          "https://orcid.org/0009-0003-2977-6048",
+          "https://doi.org/10.5281/zenodo.24605457",
+          "https://doi.org/10.5281/zenodo.24698061"
+        ],
+        "jobTitle": "Independent Mathematical Researcher & Formal Verification Systems Architect",
+        "address": { "@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR" }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "The Multiplicative Order of 2 at Primes 3·2^n + 1: Quadratic, Cubic, and Quartic Residue Criteria Along the Pierpont Strip and Fermat-Divisor Reductions",
+        "datePublished": "2026-11-30",
+        "author": { "@id": "https://tevfik.org.tr/#person" },
+        "sameAs": "https://doi.org/10.5281/zenodo.24698061",
+        "encoding": { "@type": "MediaObject", "contentUrl": "https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf", "encodingFormat": "application/pdf" },
+        "isPartOf": { "@type": "CreativeWork", "sameAs": "https://doi.org/10.5281/zenodo.24605457" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #1B365D;
+      --forest: #1E6B3A;
+      --cobalt: #1D4ED8;
+      --amber: #B45309;
+      --crimson: #991B1B;
+      --sage-bg: #F3F8F5;
+      --sand-bg: #FBF8F1;
+      --slate-bg: #F4F6FA;
+      --rule: #CBD5E1;
+      --ink: #1F2937;
+      --muted: #4B5563;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: #ffffff;
+      line-height: 1.62;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 2.2rem 1.4rem 3.5rem; }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-size: 0.85rem; color: var(--muted); padding-bottom: 0.75rem;
+      border-bottom: 1.5px solid var(--navy);
+    }
+    .lang-switch button {
+      border: 1px solid var(--navy); background: #fff; color: var(--navy);
+      padding: 0.2rem 0.65rem; border-radius: 4px; cursor: pointer; font-weight: 600; font-size: 0.82rem;
+    }
+    .lang-switch button.active { background: var(--navy); color: #fff; }
+    header { text-align: center; padding: 1.6rem 0 1.2rem; border-bottom: 1px solid var(--rule); }
+    header h1 { margin: 0; font-size: 2rem; color: var(--navy); letter-spacing: -0.01em; }
+    header .subtitle { margin: 0.35rem 0 0.7rem; color: var(--muted); font-size: 1.05rem; }
+    .meta-links { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 0.9rem; }
+    .meta-links a { color: var(--cobalt); text-decoration: none; font-weight: 500; }
+    .meta-links a:hover { text-decoration: underline; }
+    .box {
+      margin: 1.4rem 0; padding: 1rem 1.2rem; border-radius: 5px;
+      border: 1px solid var(--rule);
+    }
+    .box-sand { background: var(--sand-bg); border-color: #D97706; }
+    .box-sage { background: var(--sage-bg); border-color: var(--forest); }
+    .box-title {
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+      margin-bottom: 0.45rem;
+    }
+    .box-sand .box-title { color: var(--amber); }
+    .box-sage .box-title { color: var(--forest); }
+    h2 {
+      color: var(--navy); font-size: 1.32rem; margin: 2rem 0 0.75rem;
+      padding-bottom: 0.3rem; border-bottom: 1px solid var(--rule);
+    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; margin-top: 0.8rem; }
+    .card {
+      border: 1px solid var(--rule); border-radius: 6px; padding: 1.1rem 1.2rem; background: var(--slate-bg);
+    }
+    .card h3 { margin: 0 0 0.4rem; color: var(--navy); font-size: 1.08rem; }
+    .card p { margin: 0.4rem 0; font-size: 0.95rem; }
+    .btn {
+      display: inline-block; margin-top: 0.5rem; margin-right: 0.45rem; padding: 0.32rem 0.7rem;
+      border-radius: 4px; font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      font-size: 0.82rem; font-weight: 600; text-decoration: none;
+    }
+    .btn-primary { background: var(--navy); color: #fff; }
+    .btn-outline { border: 1px solid var(--navy); color: var(--navy); background: #fff; }
+    .badge {
+      display: inline-block; padding: 0.05rem 0.35rem; border-radius: 3px;
+      font-family: ui-monospace, Consolas, monospace; font-size: 0.82rem; font-weight: 700;
+    }
+    .bA { color: var(--forest); background: #E6F4EA; }
+    .bB { color: var(--cobalt); background: #EFF6FF; }
+    .bC { color: var(--amber); background: #FEF3C7; }
+    .bN { color: var(--crimson); background: #FEE2E2; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid var(--rule); padding: 0.55rem 0.5rem; text-align: left; vertical-align: top; }
+    th {
+      background: var(--slate-bg); color: var(--navy);
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 0.84rem;
+    }
+    code {
+      font-family: ui-monospace, Consolas, monospace; font-size: 0.88em;
+      background: #F1F5F9; padding: 0.1rem 0.32rem; border-radius: 3px;
+    }
+    pre {
+      background: #0F172A; color: #F8FAFC; padding: 0.85rem 1rem; border-radius: 5px;
+      overflow-x: auto; font-family: ui-monospace, Consolas, monospace; font-size: 0.85rem;
+    }
+    footer {
+      margin-top: 2.8rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 0.84rem; color: var(--muted);
+      text-align: center;
+    }
+    [data-lang="tr"] { display: none; }
+    html[data-active-lang="tr"] [data-lang="en"] { display: none; }
+    html[data-active-lang="tr"] [data-lang="tr"] { display: initial; }
+    html[data-active-lang="tr"] div[data-lang="tr"],
+    html[data-active-lang="tr"] p[data-lang="tr"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span>OMARWA–TEVFÎK · Domain 1 Pure Mathematics &amp; Formal Verification</span>
+      <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-tr" onclick="setLang('tr')">TR</button>
+      </div>
+    </div>
+
+    <header>
+      <h1>Ömer Tevfik Çetintaş</h1>
+      <p class="subtitle" data-lang="en">Independent Mathematical Researcher &amp; Formal Verification Systems Architect · Istanbul</p>
+      <p class="subtitle" data-lang="tr">Bağımsız Matematik Araştırmacısı ve Formel Doğrulama Sistemleri Mimarı · İstanbul</p>
+      <div class="meta-links">
+        ORCID: <a href="https://orcid.org/0009-0003-2977-6048">0009-0003-2977-6048</a>
+        &nbsp;·&nbsp; Contact: <a href="mailto:contact@tevfik.org.tr">contact@tevfik.org.tr</a>
+        &nbsp;·&nbsp; Archive DOI: <a href="https://doi.org/10.5281/zenodo.24605457">10.5281/zenodo.24605457</a>
+      </div>
+    </header>
+
+    <div class="box box-sand">
+      <div class="box-title" data-lang="en">Research Focus &amp; Epistemic Standard</div>
+      <div class="box-title" data-lang="tr">Araştırma Odağı ve Epistemik Standart</div>
+      <p data-lang="en">
+        Research centers on zero-<code>native_decide</code> <strong>Lean 4.29.0 / Mathlib</strong> formalization,
+        modular periodicity and power-residue splitting along Pierpont and affine-exponential families
+        (<code>3·2^n + 1</code>, <code>6a^k + 1</code>), finite Coxeter and crystallographic symmetries
+        (<code>E_8 &gt; E_7 &gt; E_6</code>, <code>G_444 = H_37 □ P_12</code>), and compiler-derived fail-closed
+        epistemic gates (<code>NEDENEDEN</code>) separating universal proofs
+        <span class="badge bA">[A]/[T]</span>, concrete certificates <span class="badge bA">[H]</span>,
+        computational assertions <span class="badge bB">[B]</span>, preregistered controls <span class="badge bC">[C]</span>,
+        and permanently archived negative results <span class="badge bN">[N]</span>.
+      </p>
+      <p data-lang="tr">
+        Çalışmalar; sıfır-<code>native_decide</code> <strong>Lean 4.29.0 / Mathlib</strong> formel ispat çekirdekleri,
+        Pierpont ve afin-üstel aileler (<code>3·2^n + 1</code>, <code>6a^k + 1</code>) boyunca modüler periyodiklik ve
+        kuvvet rezidüsü ayrışımı, sonlu Coxeter ve kristalografik simetriler (<code>E_8 &gt; E_7 &gt; E_6</code>,
+        <code>G_444 = H_37 □ P_12</code>) ile yapay zekâ destekli matematikte derleyici tabanlı, kalıcı negatif defterli
+        doğrulama kapıları (<code>NEDENEDEN</code>) üzerine yoğunlaşmaktadır.
+      </p>
+    </div>
+
+    <h2 data-lang="en">Published Anchors (30 November 2026)</h2>
+    <h2 data-lang="tr">Canlı Yayınlanan Ana Çapalar (30 Kasım 2026)</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Paper P3 (v1.0) — Multiplicative Order of 2 at 3·2^n + 1</h3>
+        <p data-lang="en">
+          Complete quadratic, cubic (<code>x^2 + 27y^2</code>), and quartic (<code>x^2 + 64y^2</code>) residue
+          reductions along OEIS <a href="https://oeis.org/A002253">A002253</a>, Fermat-divisor bridges
+          (<code>F_38</code>, <code>F_207</code>), and machine-checked Lean 4 verification (4 pp.).
+        </p>
+        <p data-lang="tr">
+          OEIS <a href="https://oeis.org/A002253">A002253</a> boyunca tam kuadratik, kübik (<code>x^2 + 27y^2</code>)
+          ve kuartik (<code>x^2 + 64y^2</code>) rezidü indirgemeleri, Fermat bölen köprüleri (<code>F_38</code>,
+          <code>F_207</code>) ve Lean 4 doğrulaması (4 sayfa).
+        </p>
+        <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24698061">DOI: 10.5281/zenodo.24698061</a>
+        <a class="btn btn-outline" href="https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf">PDF (4 pp.)</a>
+      </div>
+
+      <div class="card">
+        <h3>Zenodo v2.0 — Clean-Room Unified Verification Archive</h3>
+        <p data-lang="en">
+          21 Lean 4.29.0 modules · <code>139 [K] = 133 [A] (104 [T] + 29 [H]) + 6 [B]</code> ·
+          <code>3,750</code> pytest checks · <code>22 [N]</code> negative ledger · <code>0 sorry</code>,
+          <code>0 native_decide</code> · FAIR4RS RO-Crate 1.1 / CodeMeta 3.0 / REUSE 3.3 · Manuscripts <code>M1–M3</code>,
+          <code>C0</code>, <code>TN-1</code>, <code>P2</code>, <code>P4</code>.
+        </p>
+        <p data-lang="tr">
+          21 Lean 4.29.0 modülü · <code>139 [K] = 133 [A] (104 [T] + 29 [H]) + 6 [B]</code> ·
+          <code>3,750</code> pytest · <code>22 [N]</code> negatif defter · <code>0 sorry</code>,
+          <code>0 native_decide</code> · FAIR4RS RO-Crate 1.1 / REUSE 3.3 · Makaleler <code>M1–M3</code>,
+          <code>C0</code>, <code>TN-1</code>, <code>P2</code>, <code>P4</code>.
+        </p>
+        <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24605457">DOI: 10.5281/zenodo.24605457</a>
+        <a class="btn btn-outline" href="https://zenodo.org/records/24605457">Zenodo Record</a>
+      </div>
+    </div>
+
+    <h2 data-lang="en">Nine-Paper Publication Architecture (Domain 1)</h2>
+    <h2 data-lang="tr">Dokuz Makalelik Yayın Mimarisi (Domain 1)</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Code</th>
+          <th>Track</th>
+          <th>Title &amp; Scope</th>
+          <th>Venue / Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>P3</code></td>
+          <td>Wave 1 · 4 pp.</td>
+          <td>Multiplicative Order of 2 at Primes <code>3·2^n + 1</code> &amp; Fermat-Divisor Reductions</td>
+          <td><strong>Live Zenodo</strong> (<code>24698061</code>) · arXiv <code>math.NT</code> / JIS</td>
+        </tr>
+        <tr>
+          <td><code>TN-1</code></td>
+          <td>Wave 1 · 6 pp.</td>
+          <td>Eventual Periodicity &amp; Exact Pre-Period Structure for <code>3·2^n + 1</code></td>
+          <td>Inside Archive <code>24605457</code> · INTEGERS</td>
+        </tr>
+        <tr>
+          <td><code>P2</code></td>
+          <td>Wave 1 · 7 pp.</td>
+          <td>Axiom-Audited Zero-<code>native_decide</code> Lean 4.29.0 Formalisation (<code>NEDENEDEN v0.2.0</code>)</td>
+          <td>Inside Archive <code>24605457</code> · JFR / CPP</td>
+        </tr>
+        <tr>
+          <td><code>P4</code></td>
+          <td>Wave 1 · 7 pp.</td>
+          <td>Mechanical Epistemic Gates in AI-Assisted Mathematics &amp; Negative Controls</td>
+          <td>Inside Archive <code>24605457</code> · CICM</td>
+        </tr>
+        <tr>
+          <td><code>P6</code></td>
+          <td>Wave 1 · 4 pp.</td>
+          <td>Discrete Phase Grammar, <code>G_444 = H_37 □ P_12</code> Holon Prism &amp; Null-Model Audits</td>
+          <td>Wave 1 Scientific Leap · AJC / arXiv <code>math.CO</code></td>
+        </tr>
+        <tr>
+          <td><code>M1</code></td>
+          <td>Wave 2 · 21 pp.</td>
+          <td>Modular Periodicity, Open Q5 Uniqueness, Wieferich Lifting &amp; Pierpont Splitting for <code>6a^k + 1</code></td>
+          <td>Inside Archive <code>24605457</code> · Exp. Math.</td>
+        </tr>
+        <tr>
+          <td><code>M2</code></td>
+          <td>Wave 2 · 11 pp.</td>
+          <td>Cyclotomic <code>(Z/30Z)*</code> Symmetries &amp; <code>E_8 &gt; E_7 &gt; E_6</code> Cartan-Coxeter Realizations</td>
+          <td>Inside Archive <code>24605457</code> · JSC</td>
+        </tr>
+        <tr>
+          <td><code>M3</code></td>
+          <td>Wave 2 · 11 pp.</td>
+          <td>Centered Hexagonal Holon Lattices, <code>Z_354</code> Involutions &amp; <code>622 ≅ D_6</code> Chirality</td>
+          <td>Inside Archive <code>24605457</code> · DCG</td>
+        </tr>
+        <tr>
+          <td><code>C0</code></td>
+          <td>Wave 2 · 11 pp.</td>
+          <td>Zero-<code>native_decide</code> Verification Bridge, Base-10 Quarantine &amp; Negative Ledger</td>
+          <td>Inside Archive <code>24605457</code> · JAR</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="box box-sage">
+      <div class="box-title" data-lang="en">Offline Single-Command Verification</div>
+      <div class="box-title" data-lang="tr">Tek Komutlu Çevrimdışı Doğrulama</div>
+      <p data-lang="en">Every published claim, Lean module, SHA-256 digest, and test suite in Zenodo v2.0 can be audited offline with Python 3.11+ standard library only:</p>
+      <p data-lang="tr">Zenodo v2.0 arşivindeki her iddia, Lean modülü, SHA-256 özeti ve test paketi yalnızca Python 3.11+ standart kütüphanesiyle çevrimdışı doğrulanabilir:</p>
+      <pre>python3 verify_cleanroom.py --run-tests
+python3 verify_p3_orders.py</pre>
+    </div>
+
+    <footer>
+      Ömer Tevfik Çetintaş · ORCID <a href="https://orcid.org/0009-0003-2977-6048">0009-0003-2977-6048</a> ·
+      <a href="mailto:contact@tevfik.org.tr">contact@tevfik.org.tr</a> ·
+      <a href="https://oeis.org/A002253">OEIS A002253</a> ·
+      <a href="https://archive.softwareheritage.org/swh:1:dir:c80f910eeca352fc2718d0912e05c69d95116745">Software Heritage</a>
+      <br>Domain 1 Open Science &amp; Clean-Room Verification · Text &amp; Manuscripts CC-BY-4.0 · Code &amp; Lean Proofs Apache-2.0
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.setAttribute("data-active-lang", lang);
+      document.documentElement.lang = lang;
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      document.getElementById("btn-tr").classList.toggle("active", lang === "tr");
+    }
+  </script>
+</body>
+</html>
