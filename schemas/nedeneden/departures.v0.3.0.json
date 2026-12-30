@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tevfik.org.tr/schemas/nedeneden/departures.v0.3.0.json",
+  "title": "NEDENEDEN v0.3.2 Semantic Fidelity Departure Registry",
+  "type": "object",
+  "required": ["schema", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "nedeneden.departures.v0_3_0"
+    },
+    "reference": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "lean_theorem",
+          "category",
+          "natural_language_guard",
+          "lean_guard",
+          "verified"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "pattern": "^K-\\d{4}$"
+          },
+          "lean_theorem": {
+            "type": "string",
+            "minLength": 3
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "TOTAL_FUNCTION_BOUNDARY",
+              "FINITE_DOMAIN_ENCODING",
+              "NAT_SUBTRACTION_TRUNCATION",
+              "EXPLICIT_SIDE_CONDITION"
+            ]
+          },
+          "natural_language_guard": {
+            "type": "string",
+            "minLength": 5
+          },
+          "lean_guard": {
+            "type": "string",
+            "minLength": 3
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
