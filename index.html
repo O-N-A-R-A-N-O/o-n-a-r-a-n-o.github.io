@@ -4,12 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ömer Tevfik Çetintaş · Pure Mathematics &amp; Formal Verification (tevfik.org.tr)</title>
-  <meta name="description" content="Official research homepage of Ömer Tevfik Çetintaş (Istanbul, ORCID 0009-0003-2977-6048): zero-native_decide Lean 4.36.0 / Mathlib formalization, modular periodicity, Pierpont primes, Ramanujan unitary Cayley graphs, and fail-closed epistemic verification.">
-  <meta name="citation_title" content="The Multiplicative Order of 2 at Primes 3·2^n + 1: Quadratic, Cubic, and Quartic Residue Criteria Along the Pierpont Strip and Fermat-Divisor Reductions">
-  <meta name="citation_author" content="Çetintaş, Ömer Tevfik">
-  <meta name="citation_publication_date" content="2026/11/30">
-  <meta name="citation_doi" content="10.5281/zenodo.24698061">
-  <meta name="citation_pdf_url" content="https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf">
+  <meta name="description" content="Official research homepage of Ömer Tevfik Çetintaş (Istanbul, ORCID 0009-0003-2977-6048): zero-native_decide Lean 4.36.0 / Mathlib formalization, modular periodicity, Pierpont primes, arithmetic (reduced-inequality) form of Droll's Ramanujan unitary Cayley criteria, and fail-closed epistemic verification.">
   <link rel="canonical" href="https://tevfik.org.tr/">
   <script type="application/ld+json">
   {
@@ -166,6 +161,7 @@
     html[data-active-lang="tr"] [data-lang="tr"] { display: initial; }
     html[data-active-lang="tr"] div[data-lang="tr"],
     html[data-active-lang="tr"] p[data-lang="tr"] { display: block; }
+    html[data-active-lang="tr"] table[data-lang="tr"] { display: table; }
   </style>
 </head>
 <body>
@@ -190,12 +186,39 @@
     </header>
 
     <div class="box box-sand">
+      <div class="box-title" data-lang="en">Transparency &amp; Scope</div>
+      <div class="box-title" data-lang="tr">Şeffaflık ve Kapsam</div>
+      <p data-lang="en">
+        This portal publishes <strong>single-author, unrefereed preprints</strong> and machine-checked verification artifacts.
+        Large language models were used for drafting, coding, refactoring, and cross-check assistance under sole-author direction
+        and deterministic compiler gates; every formal <code>[A]</code> theorem is checked by the Lean 4.36.0 kernel
+        (<code>0 sorry</code>, <code>0 native_decide</code>). Several formalized modules are machine-checked formalizations of
+        classical literature results (e.g., Gauss, Droll 2010). External AI audits are useful sanity checks and are
+        <strong>not</strong> peer review. Earlier March 2026 Zenodo records (including the historical E8 note
+        <a href="https://doi.org/10.5281/zenodo.19036267">10.5281/zenodo.19036267</a>) are superseded historical drafts;
+        see the corrections table in <code>M1</code>. All identified errata and refuted or narrowed claims are archived
+        permanently in the negative ledger <span class="badge bN">[N]</span>.
+      </p>
+      <p data-lang="tr">
+        Bu sayfa, <strong>tek yazarlı ve hakem sürecinden geçmemiş ön-baskılar</strong> ile makine-doğrulanmış kanıt paketleri
+        sunar. Metin taslağı, kodlama ve çapraz denetimlerde tek yazar denetiminde ve deterministik derleyici kapıları altında
+        yapay zekâ araçlarından yararlanılmıştır; tüm biçimsel <code>[A]</code> teoremleri Lean 4.36.0 çekirdeğiyle doğrulanır
+        (<code>0 sorry</code>, <code>0 native_decide</code>). Çekirdekteki pek çok modül klasik literatür teoremlerinin
+        (ör. Gauss, Droll 2010) formelleştirmesidir. Harici yapay zekâ denetimleri hakem değerlendirmesi yerine geçmez.
+        Mart 2026 tarihli eski Zenodo kayıtları (E8 notu
+        <a href="https://doi.org/10.5281/zenodo.19036267">10.5281/zenodo.19036267</a> dâhil) yürürlükten kaldırılmış
+        tarihsel taslaklardır; düzeltmeler için <code>M1</code> düzeltme tablosuna bakınız. Saptanan tüm hatalar ve daraltılan
+        iddialar kalıcı negatif deftere <span class="badge bN">[N]</span> işlenir.
+      </p>
+    </div>
+
+    <div class="box box-sand">
       <div class="box-title" data-lang="en">Research Focus &amp; Epistemic Standard</div>
       <div class="box-title" data-lang="tr">Araştırma Odağı ve Epistemik Standart</div>
       <p data-lang="en">
         Research centers on zero-<code>native_decide</code> <strong>Lean 4.36.0 / Mathlib</strong> formalization,
         modular periodicity and power-residue splitting along Pierpont and affine-exponential families
-        (<code>3·2^n + 1</code>, <code>6a^k + 1</code>), Ramanujan unitary Cayley graph classifications,
+        (<code>3·2^n + 1</code>, <code>6a^k + 1</code>), arithmetic (reduced-inequality) form of Droll's Ramanujan unitary Cayley criteria,
         finite Coxeter and crystallographic symmetries (<code>E_8 &gt; E_7 &gt; E_6</code>,
         <code>G_444 = H_37 □ P_12</code>), and compiler-derived fail-closed epistemic gates
         (<code>NEDENEDEN</code>) strictly separating unbounded universal proofs
@@ -206,8 +229,9 @@
       <p data-lang="tr">
         Çalışmalar; sıfır-<code>native_decide</code> <strong>Lean 4.36.0 / Mathlib</strong> formel ispat çekirdekleri,
         Pierpont ve afin-üstel aileler (<code>3·2^n + 1</code>, <code>6a^k + 1</code>) boyunca modüler periyodiklik ve
-        kuvvet rezidüsü ayrışımı, Ramanujan birim Cayley graf sınıflandırmaları, sonlu Coxeter ve kristalografik
-        simetriler (<code>E_8 &gt; E_7 &gt; E_6</code>, <code>G_444 = H_37 □ P_12</code>) ile yapay zekâ destekli
+        kuvvet rezidüsü ayrışımı, Droll Ramanujan birim Cayley ölçütlerinin aritmetik (indirgenmiş eşitsizlik) biçimi,
+        sonlu Coxeter ve kristalografik simetriler (<code>E_8 &gt; E_7 &gt; E_6</code>,
+        <code>G_444 = H_37 □ P_12</code>) ile yapay zekâ destekli
         matematikte derleyici tabanlı, sıkı <code>[T]/[H]</code> ayrımlı ve kalıcı negatif defterli doğrulama kapıları
         (<code>NEDENEDEN</code>) üzerine yoğunlaşmaktadır.
       </p>
@@ -244,7 +268,7 @@
         <h3>Zenodo v2.3 (Current Release · 28 December 2026)</h3>
         <p data-lang="en">
           Clean-room unified verification archive (425 files, Concept DOI <code>10.5281/zenodo.24605456</code>):
-          40 Lean 4.36.0 modules (308 theorem declarations, incl. Droll 2010 Ramanujan unitary Cayley classification) ·
+          40 Lean 4.36.0 modules (308 theorem declarations, incl. arithmetic (reduced-inequality) form of Droll 2010 Ramanujan unitary Cayley criteria) ·
           <code>196 [K] = 190 [A] (142 [T] 74.74% + 48 [H] 25.26%) + 6 [B]</code> ·
           <code>3,770</code> pytest checks · <code>30 [N]</code> negative ledger · <code>0 sorry</code>, <code>0 native_decide</code> ·
           FAIR4RS RO-Crate 1.1 / CodeMeta 3.0 / CITATION.cff 1.2.0 / REUSE 3.3 · Manuscripts <code>M1–M3</code>, <code>C0</code>,
@@ -252,7 +276,7 @@
         </p>
         <p data-lang="tr">
           Temiz-oda birleşik doğrulama arşivi (425 dosya, Konsept DOI <code>10.5281/zenodo.24605456</code>):
-          40 Lean 4.36.0 modülü (308 teorem bildirimi, Droll 2010 Ramanujan birim Cayley sınıflandırması dâhil) ·
+          40 Lean 4.36.0 modülü (308 teorem bildirimi, Droll 2010 Ramanujan birim Cayley ölçütlerinin aritmetik (indirgenmiş eşitsizlik) biçimi dâhil) ·
           <code>196 [K] = 190 [A] (142 [T] %74,74 + 48 [H] %25,26) + 6 [B]</code> ·
           <code>3.770</code> pytest · <code>30 [N]</code> negatif defter · <code>0 sorry</code>, <code>0 native_decide</code> ·
           FAIR4RS RO-Crate 1.1 / CodeMeta 3.0 / CITATION.cff 1.2.0 / REUSE 3.3 · Makaleler <code>M1–M3</code>, <code>C0</code>,
@@ -285,14 +309,18 @@
       <div class="card">
         <h3>Paper P3 (v1.0) — Multiplicative Order of 2 at 3·2^n + 1</h3>
         <p data-lang="en">
-          Complete quadratic, cubic (<code>x^2 + 27y^2</code>), and quartic (<code>x^2 + 64y^2</code>) residue
+          Quadratic, cubic (<code>x^2 + 27y^2</code>), and quartic-threshold (<code>x^2 + 64y^2</code>) residue
           reductions along OEIS <a href="https://oeis.org/A002253">A002253</a>, Fermat-divisor bridges
-          (<code>F_38</code>, <code>F_207</code>), and machine-checked Lean 4 verification (4 pp.).
+          (<code>F_38</code>, <code>F_207</code>), and Lean 4 group-theoretic / concrete-decomposition checks (4 pp.).<br>
+          <strong>Erratum (30 Dec 2026):</strong> <code>x^2 + 64y^2</code> detects only <code>n - s ≥ 2</code>; it does not determine
+          the full index (<code>n = 30</code>: <code>I = 4</code> vs <code>n = 2208</code>: <code>I = 32</code>). Corrected <code>v1.1</code> in preparation (<code>N-0031</code>).
         </p>
         <p data-lang="tr">
-          OEIS <a href="https://oeis.org/A002253">A002253</a> boyunca tam kuadratik, kübik (<code>x^2 + 27y^2</code>)
-          ve kuartik (<code>x^2 + 64y^2</code>) rezidü indirgemeleri, Fermat bölen köprüleri (<code>F_38</code>,
-          <code>F_207</code>) ve Lean 4 doğrulaması (4 sayfa).
+          OEIS <a href="https://oeis.org/A002253">A002253</a> boyunca kuadratik, kübik (<code>x^2 + 27y^2</code>)
+          ve kuartik-eşik (<code>x^2 + 64y^2</code>) rezidü indirgemeleri, Fermat bölen köprüleri (<code>F_38</code>,
+          <code>F_207</code>) ve Lean 4 grup-kuramsal / somut ayrışım kontrolleri (4 sayfa).<br>
+          <strong>Düzeltme (30 Ara 2026):</strong> <code>x^2 + 64y^2</code> yalnızca <code>n - s ≥ 2</code> eşiğini belirler,
+          tam indisi belirlemez (<code>n = 30</code>: <code>I = 4</code> vs <code>n = 2208</code>: <code>I = 32</code>). Düzeltilmiş <code>v1.1</code> hazırlık aşamasında (<code>N-0031</code>).
         </p>
         <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24698061">DOI: 10.5281/zenodo.24698061</a>
         <a class="btn btn-outline" href="https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf">PDF (4 pp.)</a>
@@ -301,14 +329,16 @@
       <div class="card">
         <h3>Paper P6 (v1.0) — Discrete Phase Grammar &amp; G_444 Holon Prism</h3>
         <p data-lang="en">
-          Cartesian-product lattice <code>G_444 = H_37 □ P_12</code>, wreath symmetry
-          <code>S_6 ≀ C_2</code>, Lean 4 <code>K-0175..K-0180</code> bridge, and preregistered
-          shuffled/random null-model falsification audits (4 pp.).
+          <code>(Z/30Z)^×</code> deck and half-period folding, conditional null-model audit of <code>P_m mod 30</code>
+          over 3,749 moduli, <code>G_444 = H_37 □ P_12</code> prism with unique antipodal-fixed edge,
+          <code>Z_354</code> operator algebra, and <code>S^2</code> Gauss–Bonnet defect budget (4 pp.).
+          Note: <code>K-0175..K-0177</code> in P6 v1.0 are provisional v2.1 IDs.
         </p>
         <p data-lang="tr">
-          Kartezyen çarpım örgüsü <code>G_444 = H_37 □ P_12</code>, çelenk simetrisi
-          <code>S_6 ≀ C_2</code>, Lean 4 <code>K-0175..K-0180</code> köprüsü ve ön-kayıtlı
-          karıştırılmış/rastgele sıfır-model yanlışlama denetimleri (4 sayfa).
+          <code>(Z/30Z)^×</code> destesi ve yarı-periyot katlanması, 3.749 modül üzerinde <code>P_m mod 30</code>
+          koşullu sıfır-model denetimi, tek antipod-sabit kenarlı <code>G_444 = H_37 □ P_12</code> prizması,
+          <code>Z_354</code> operatör cebiri ve <code>S^2</code> Gauss–Bonnet kusur bütçesi (4 sayfa).
+          Not: P6 v1.0 içindeki <code>K-0175..K-0177</code> geçici v2.1 kimlikleridir.
         </p>
         <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24727007">DOI: 10.5281/zenodo.24727007</a>
         <a class="btn btn-outline" href="https://zenodo.org/records/24727007/files/P6_omarwa_weyl_holon.pdf">PDF (4 pp.)</a>
@@ -318,81 +348,149 @@
     <h2 data-lang="en">Nine-Paper Publication Architecture</h2>
     <h2 data-lang="tr">Dokuz Makalelik Yayın Mimarisi</h2>
 
-    <table>
+    <table data-lang="en">
       <thead>
         <tr>
           <th>Code</th>
           <th>Track</th>
           <th>Title &amp; Scope</th>
-          <th>Venue / Status</th>
+          <th>Target venue (not yet submitted)</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td><code>P3</code></td>
           <td>Wave 1 · 4 pp.</td>
-          <td>Multiplicative Order of 2 at Primes <code>3·2^n + 1</code> &amp; Fermat-Divisor Reductions</td>
-          <td><strong>Live Zenodo</strong> (<code>24698061</code>) · arXiv <code>math.NT</code> / JIS</td>
+          <td>Multiplicative Order of 2 at Primes <code>3·2^n + 1</code> &amp; Fermat-Divisor Reductions (v1.1 errata in prep.)</td>
+          <td><strong>Live Zenodo preprint</strong> (<code>24698061</code>) · target: arXiv <code>math.NT</code> / JIS</td>
         </tr>
         <tr>
           <td><code>TN-1</code></td>
           <td>Wave 1 · 6 pp.</td>
           <td>Eventual Periodicity &amp; Exact Pre-Period Structure for <code>3·2^n + 1</code></td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · INTEGERS</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: INTEGERS</td>
         </tr>
         <tr>
           <td><code>P2</code></td>
           <td>Wave 1 · 7 pp.</td>
           <td>Axiom-Audited Zero-<code>native_decide</code> Lean 4 Formalisation (<code>NEDENEDEN v0.2.0</code>)</td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · JFR / CPP</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: JFR / CPP</td>
         </tr>
         <tr>
           <td><code>P4</code></td>
           <td>Wave 1 · 7 pp.</td>
           <td>Mechanical Epistemic Gates in AI-Assisted Mathematics &amp; Negative Controls</td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · CICM</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: CICM</td>
         </tr>
         <tr>
           <td><code>P6</code></td>
           <td>Wave 1 · 4 pp.</td>
-          <td>Discrete Phase Grammar, <code>G_444 = H_37 □ P_12</code> Holon Prism &amp; <code>K-0175..K-0180</code> Null-Model Audits</td>
-          <td><strong>Live Zenodo</strong> (<code>24727007</code>) · AJC / arXiv <code>math.CO</code></td>
+          <td>Discrete Phase Grammar, <code>G_444 = H_37 □ P_12</code> Holon Prism &amp; 3,749-Modulus Conditional Null-Model Audit</td>
+          <td><strong>Live Zenodo preprint</strong> (<code>24727007</code>) · target: AJC / arXiv <code>math.CO</code></td>
         </tr>
         <tr>
           <td><code>M1</code></td>
           <td>Wave 2 · 27 pp.</td>
-          <td>Modular Periodicity, Open Q5, Wieferich, Pierpont &amp; Droll Unitary Cayley Classification (<code>128 [A] + 2 [B]</code>)</td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · Exp. Math.</td>
+          <td>Modular Periodicity, Open Q5, Wieferich, Pierpont &amp; Droll Unitary Cayley Arithmetic Criteria (<code>128 [A] + 2 [B]</code>)</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: Exp. Math.</td>
         </tr>
         <tr>
           <td><code>M2</code></td>
           <td>Wave 2 · 12 pp.</td>
           <td>Cyclotomic <code>(Z/30Z)*</code>, <code>E_8 &gt; E_7 &gt; E_6</code> &amp; Weyl Atlas Dualities (<code>21 [A] + 4 [B]</code>)</td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · JSC</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: JSC</td>
         </tr>
         <tr>
           <td><code>M3</code></td>
           <td>Wave 2 · 13 pp.</td>
           <td>Centered Hexagonal Holon Lattices, <code>Z_354</code>, <code>622 ≅ D_6</code> &amp; Topology/Torus (<code>29 [A]</code>)</td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · DCG</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: DCG</td>
         </tr>
         <tr>
           <td><code>C0</code></td>
           <td>Wave 2 · 14 pp.</td>
           <td>Zero-<code>native_decide</code> Bridge, Strict <code>[T]/[H]</code> Audit, Base-10 Quarantine (<code>12 [A]</code>) &amp; <code>30 [N]</code> Ledger</td>
-          <td>Inside Archive <code>25714964</code> (<code>v2.3</code>) · JAR</td>
+          <td>Inside archive <code>25714964</code> (<code>v2.3</code>) · target: JAR</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table data-lang="tr">
+      <thead>
+        <tr>
+          <th>Kod</th>
+          <th>Dalga</th>
+          <th>Başlık ve Kapsam</th>
+          <th>Hedef dergi (henüz gönderilmedi)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>P3</code></td>
+          <td>Dalga 1 · 4 s.</td>
+          <td><code>3·2^n + 1</code> Asallarında 2'nin Çarpımsal Mertebesi ve Fermat Bölen İndirgemeleri (v1.1 düzeltmesi hazırlıkta)</td>
+          <td><strong>Canlı Zenodo ön-baskısı</strong> (<code>24698061</code>) · hedef: arXiv <code>math.NT</code> / JIS</td>
+        </tr>
+        <tr>
+          <td><code>TN-1</code></td>
+          <td>Dalga 1 · 6 s.</td>
+          <td><code>3·2^n + 1</code> İçin Nihai Periyodiklik ve Kesin Ön-Periyot Yapısı</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: INTEGERS</td>
+        </tr>
+        <tr>
+          <td><code>P2</code></td>
+          <td>Dalga 1 · 7 s.</td>
+          <td>Aksiyom-Denetimli Sıfır-<code>native_decide</code> Lean 4 Formelleştirmesi (<code>NEDENEDEN v0.2.0</code>)</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: JFR / CPP</td>
+        </tr>
+        <tr>
+          <td><code>P4</code></td>
+          <td>Dalga 1 · 7 s.</td>
+          <td>Yapay Zekâ Destekli Matematikte Mekanik Epistemik Kapılar ve Negatif Kontroller</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: CICM</td>
+        </tr>
+        <tr>
+          <td><code>P6</code></td>
+          <td>Dalga 1 · 4 s.</td>
+          <td>Ayrık Faz Grameri, <code>G_444 = H_37 □ P_12</code> Holon Prizması ve 3.749 Modüllü Koşullu Sıfır-Model Denetimi</td>
+          <td><strong>Canlı Zenodo ön-baskısı</strong> (<code>24727007</code>) · hedef: AJC / arXiv <code>math.CO</code></td>
+        </tr>
+        <tr>
+          <td><code>M1</code></td>
+          <td>Dalga 2 · 27 s.</td>
+          <td>Modüler Periyodiklik, Açık Q5, Wieferich, Pierpont ve Droll Birim Cayley Aritmetik Ölçütleri (<code>128 [A] + 2 [B]</code>)</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: Exp. Math.</td>
+        </tr>
+        <tr>
+          <td><code>M2</code></td>
+          <td>Dalga 2 · 12 s.</td>
+          <td>Siklotomik <code>(Z/30Z)*</code>, <code>E_8 &gt; E_7 &gt; E_6</code> ve Weyl Atlas İkilikleri (<code>21 [A] + 4 [B]</code>)</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: JSC</td>
+        </tr>
+        <tr>
+          <td><code>M3</code></td>
+          <td>Dalga 2 · 13 s.</td>
+          <td>Merkezli Altıgen Holon Kafesleri, <code>Z_354</code>, <code>622 ≅ D_6</code> ve Topoloji/Torus (<code>29 [A]</code>)</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: DCG</td>
+        </tr>
+        <tr>
+          <td><code>C0</code></td>
+          <td>Dalga 2 · 14 s.</td>
+          <td>Sıfır-<code>native_decide</code> Köprüsü, Sıkı <code>[T]/[H]</code> Denetimi, 10-Tabanı Karantinası (<code>12 [A]</code>) ve <code>30 [N]</code> Defteri</td>
+          <td>Arşiv <code>25714964</code> (<code>v2.3</code>) içinde · hedef: JAR</td>
         </tr>
       </tbody>
     </table>
 
     <div class="box box-sage">
-      <div class="box-title" data-lang="en">Offline Single-Command Verification</div>
-      <div class="box-title" data-lang="tr">Tek Komutlu Çevrimdışı Doğrulama</div>
-      <p data-lang="en">Every claim, Lean 4.36.0 module, SHA-256 digest, and metadata file in Zenodo v2.3 (<code>10.5281/zenodo.25714964</code>) can be audited offline with the Python 3.11+ standard library; the three bundled test suites additionally need five common packages:</p>
-      <p data-lang="tr">Zenodo v2.3 (<code>10.5281/zenodo.25714964</code>) arşivindeki her iddia, Lean 4.36.0 modülü, SHA-256 özeti ve üst veri dosyası Python 3.11+ standart kütüphanesiyle çevrimdışı doğrulanabilir; paketteki üç test takımı için ayrıca beş yaygın paket gerekir:</p>
+      <div class="box-title" data-lang="en">Offline Verification &amp; Kernel Rebuild</div>
+      <div class="box-title" data-lang="tr">Çevrimdışı Doğrulama ve Çekirdek Derlemesi</div>
+      <p data-lang="en">In Zenodo v2.3 (<code>10.5281/zenodo.25714964</code>), <code>verify_cleanroom.py</code> checks the SHA-256 manifest, FAIR metadata, isolation hygiene, and bundled reports using only the Python 3.11+ standard library; <code>--run-tests</code> executes the three bundled pytest suites (five common packages required). Full kernel re-verification of the Lean 4.36.0 proofs requires running <code>lake build</code> inside <code>01_kulliyat_cleanroom/ispat</code> with Lean 4.36.0:</p>
+      <p data-lang="tr">Zenodo v2.3 (<code>10.5281/zenodo.25714964</code>) arşivinde <code>verify_cleanroom.py</code> yalnızca Python 3.11+ standart kütüphanesiyle SHA-256 manifestini, FAIR üst verilerini, izolasyon hijyenini ve paket içindeki raporları doğrular; <code>--run-tests</code> üç pytest takımını çalıştırır (beş yaygın paket gerekir). Lean 4.36.0 ispatlarının çekirdekten sıfırdan doğrulanması için <code>01_kulliyat_cleanroom/ispat</code> dizininde Lean 4.36.0 ile <code>lake build</code> çalıştırılmalıdır:</p>
       <pre>python3 verify_cleanroom.py
 python3 -m pip install pytest numpy sympy pyyaml matplotlib
-python3 verify_cleanroom.py --run-tests</pre>
+python3 verify_cleanroom.py --run-tests
+cd 01_kulliyat_cleanroom/ispat &amp;&amp; lake build</pre>
     </div>
 
     <footer>
