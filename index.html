@@ -44,16 +44,17 @@
         "headline": "The Multiplicative Order of 2 at Primes 3·2^n + 1: Quadratic, Cubic, and Quartic Residue Criteria Along the Pierpont Strip and Fermat-Divisor Reductions",
         "datePublished": "2026-11-30",
         "author": { "@id": "https://tevfik.org.tr/#person" },
-        "sameAs": "https://doi.org/10.5281/zenodo.24698061",
-        "encoding": { "@type": "MediaObject", "contentUrl": "https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf", "encodingFormat": "application/pdf" }
+        "datePublished": "2026-12-30",
+        "sameAs": "https://doi.org/10.5281/zenodo.25795660",
+        "encoding": { "@type": "MediaObject", "contentUrl": "https://zenodo.org/records/25795660/files/P3_omarwa_orders.pdf", "encodingFormat": "application/pdf" }
       },
       {
         "@type": "ScholarlyArticle",
         "headline": "Discrete Phase Grammar, the G_444 = H_37 □ P_12 Holon Prism, and Null-Model Selection Audits on (Z/30Z)^×",
-        "datePublished": "2026-12-01",
+        "datePublished": "2026-12-30",
         "author": { "@id": "https://tevfik.org.tr/#person" },
-        "sameAs": "https://doi.org/10.5281/zenodo.24727007",
-        "encoding": { "@type": "MediaObject", "contentUrl": "https://zenodo.org/records/24727007/files/P6_omarwa_weyl_holon.pdf", "encodingFormat": "application/pdf" }
+        "sameAs": "https://doi.org/10.5281/zenodo.25795666",
+        "encoding": { "@type": "MediaObject", "contentUrl": "https://zenodo.org/records/25795666/files/P6_omarwa_weyl_holon.pdf", "encodingFormat": "application/pdf" }
       }
     ]
   }
@@ -307,41 +308,45 @@
       </div>
 
       <div class="card">
-        <h3>Paper P3 (v1.0) — Multiplicative Order of 2 at 3·2^n + 1</h3>
+        <h3>Paper P3 (v1.1) — Multiplicative Order of 2 at 3·2^n + 1</h3>
         <p data-lang="en">
           Quadratic, cubic (<code>x^2 + 27y^2</code>), and quartic-threshold (<code>x^2 + 64y^2</code>) residue
-          reductions along OEIS <a href="https://oeis.org/A002253">A002253</a>, Fermat-divisor bridges
-          (<code>F_38</code>, <code>F_207</code>), and Lean 4 group-theoretic / concrete-decomposition checks (4 pp.).<br>
-          <strong>Erratum (30 Dec 2026):</strong> <code>x^2 + 64y^2</code> detects only <code>n - s ≥ 2</code>; it does not determine
-          the full index (<code>n = 30</code>: <code>I = 4</code> vs <code>n = 2208</code>: <code>I = 32</code>). Corrected <code>v1.1</code> in preparation (<code>N-0031</code>).
+          reductions along the first 19 primes of OEIS <a href="https://oeis.org/A002253">A002253</a>,
+          higher-index 8th-power instances (<code>n = 2208, 2816</code>), Fermat-divisor bridges
+          (<code>F_38</code>, <code>F_207</code>), and Lean 4.36.0 checks + standalone <code>verify_p3_v1_1.py</code> (6 pp.).<br>
+          <strong>Erratum (30 Dec 2026):</strong> <code>v1.1</code> corrects <code>v1.0</code> (<code>10.5281/zenodo.24698061</code>, logged as <code>N-0031</code>):
+          <code>x^2 + 64y^2</code> detects only <code>n - s ≥ 2</code>, not the full index (<code>n = 30</code>: <code>I = 4</code> vs <code>n = 2208</code>: <code>I = 32</code>).
         </p>
         <p data-lang="tr">
-          OEIS <a href="https://oeis.org/A002253">A002253</a> boyunca kuadratik, kübik (<code>x^2 + 27y^2</code>)
-          ve kuartik-eşik (<code>x^2 + 64y^2</code>) rezidü indirgemeleri, Fermat bölen köprüleri (<code>F_38</code>,
-          <code>F_207</code>) ve Lean 4 grup-kuramsal / somut ayrışım kontrolleri (4 sayfa).<br>
-          <strong>Düzeltme (30 Ara 2026):</strong> <code>x^2 + 64y^2</code> yalnızca <code>n - s ≥ 2</code> eşiğini belirler,
-          tam indisi belirlemez (<code>n = 30</code>: <code>I = 4</code> vs <code>n = 2208</code>: <code>I = 32</code>). Düzeltilmiş <code>v1.1</code> hazırlık aşamasında (<code>N-0031</code>).
+          OEIS <a href="https://oeis.org/A002253">A002253</a> ilk 19 asalı boyunca kuadratik, kübik (<code>x^2 + 27y^2</code>)
+          ve kuartik-eşik (<code>x^2 + 64y^2</code>) rezidü indirgemeleri, yüksek indisli 8. kuvvet örnekleri
+          (<code>n = 2208, 2816</code>), Fermat bölen köprüleri (<code>F_38</code>, <code>F_207</code>) ve Lean 4.36.0
+          kontrolleri + bağımsız <code>verify_p3_v1_1.py</code> (6 sayfa).<br>
+          <strong>Düzeltme (30 Ara 2026):</strong> <code>v1.1</code> sürümü <code>v1.0</code>'ı düzeltir (<code>10.5281/zenodo.24698061</code>, <code>N-0031</code>):
+          <code>x^2 + 64y^2</code> tam indisi değil yalnızca <code>n - s ≥ 2</code> eşiğini belirler (<code>n = 30</code>: <code>I = 4</code> vs <code>n = 2208</code>: <code>I = 32</code>).
         </p>
-        <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24698061">DOI: 10.5281/zenodo.24698061</a>
-        <a class="btn btn-outline" href="https://zenodo.org/records/24698061/files/P3_omarwa_orders.pdf">PDF (4 pp.)</a>
+        <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.25795660">DOI: 10.5281/zenodo.25795660</a>
+        <a class="btn btn-outline" href="https://zenodo.org/records/25795660/files/P3_omarwa_orders.pdf">PDF (6 pp.)</a>
       </div>
 
       <div class="card">
-        <h3>Paper P6 (v1.0) — Discrete Phase Grammar &amp; G_444 Holon Prism</h3>
+        <h3>Paper P6 (v1.1) — Discrete Phase Grammar &amp; G_444 Holon Prism</h3>
         <p data-lang="en">
           <code>(Z/30Z)^×</code> deck and half-period folding, conditional null-model audit of <code>P_m mod 30</code>
-          over 3,749 moduli, <code>G_444 = H_37 □ P_12</code> prism with unique antipodal-fixed edge,
-          <code>Z_354</code> operator algebra, and <code>S^2</code> Gauss–Bonnet defect budget (4 pp.).
-          Note: <code>K-0175..K-0177</code> in P6 v1.0 are provisional v2.1 IDs.
+          over 3,749 moduli (<code>N-0027</code>), <code>G_444 = H_37 □ P_12</code> prism with unique antipodal-fixed edge,
+          <code>Z_354</code> operator algebra, spherical triangulation Gauss–Bonnet defect budget, and zero-dependency
+          standalone <code>verify_p6_v1_1.py</code> (5 pp.; updates <code>v1.0</code> <code>10.5281/zenodo.24727007</code>;
+          maps provisional v2.1 IDs <code>K-0175..K-0177</code> to canonical <code>K-0055/0056</code>, <code>K-0183</code>).
         </p>
         <p data-lang="tr">
           <code>(Z/30Z)^×</code> destesi ve yarı-periyot katlanması, 3.749 modül üzerinde <code>P_m mod 30</code>
-          koşullu sıfır-model denetimi, tek antipod-sabit kenarlı <code>G_444 = H_37 □ P_12</code> prizması,
-          <code>Z_354</code> operatör cebiri ve <code>S^2</code> Gauss–Bonnet kusur bütçesi (4 sayfa).
-          Not: P6 v1.0 içindeki <code>K-0175..K-0177</code> geçici v2.1 kimlikleridir.
+          koşullu sıfır-model denetimi (<code>N-0027</code>), tek antipod-sabit kenarlı <code>G_444 = H_37 □ P_12</code> prizması,
+          <code>Z_354</code> operatör cebiri, küresel üçgenleme Gauss–Bonnet kusur bütçesi ve sıfır dış bağımlılıklı
+          <code>verify_p6_v1_1.py</code> (5 sayfa; <code>v1.0</code> <code>10.5281/zenodo.24727007</code> güncellemesi;
+          geçici v2.1 kimlikleri <code>K-0175..K-0177</code> ↔ kanonik <code>K-0055/0056</code>, <code>K-0183</code>).
         </p>
-        <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.24727007">DOI: 10.5281/zenodo.24727007</a>
-        <a class="btn btn-outline" href="https://zenodo.org/records/24727007/files/P6_omarwa_weyl_holon.pdf">PDF (4 pp.)</a>
+        <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.25795666">DOI: 10.5281/zenodo.25795666</a>
+        <a class="btn btn-outline" href="https://zenodo.org/records/25795666/files/P6_omarwa_weyl_holon.pdf">PDF (5 pp.)</a>
       </div>
     </div>
 
@@ -360,9 +365,9 @@
       <tbody>
         <tr>
           <td><code>P3</code></td>
-          <td>Wave 1 · 4 pp.</td>
-          <td>Multiplicative Order of 2 at Primes <code>3·2^n + 1</code> &amp; Fermat-Divisor Reductions (v1.1 errata in prep.)</td>
-          <td><strong>Live Zenodo preprint</strong> (<code>24698061</code>) · target: arXiv <code>math.NT</code> / JIS</td>
+          <td>Wave 1 · 6 pp.</td>
+          <td>Multiplicative Order of 2 at Primes <code>3·2^n + 1</code> &amp; Fermat-Divisor Reductions (<code>v1.1</code>, <code>N-0031</code> errata)</td>
+          <td><strong>Live Zenodo v1.1 preprint</strong> (<code>25795660</code>) · target: arXiv <code>math.NT</code> / JIS</td>
         </tr>
         <tr>
           <td><code>TN-1</code></td>
@@ -384,9 +389,9 @@
         </tr>
         <tr>
           <td><code>P6</code></td>
-          <td>Wave 1 · 4 pp.</td>
-          <td>Discrete Phase Grammar, <code>G_444 = H_37 □ P_12</code> Holon Prism &amp; 3,749-Modulus Conditional Null-Model Audit</td>
-          <td><strong>Live Zenodo preprint</strong> (<code>24727007</code>) · target: AJC / arXiv <code>math.CO</code></td>
+          <td>Wave 1 · 5 pp.</td>
+          <td>Discrete Phase Grammar, <code>G_444 = H_37 □ P_12</code> Holon Prism &amp; 3,749-Modulus Conditional Null-Model Audit (<code>v1.1</code>)</td>
+          <td><strong>Live Zenodo v1.1 preprint</strong> (<code>25795666</code>) · target: AJC / arXiv <code>math.CO</code></td>
         </tr>
         <tr>
           <td><code>M1</code></td>
@@ -427,9 +432,9 @@
       <tbody>
         <tr>
           <td><code>P3</code></td>
-          <td>Dalga 1 · 4 s.</td>
-          <td><code>3·2^n + 1</code> Asallarında 2'nin Çarpımsal Mertebesi ve Fermat Bölen İndirgemeleri (v1.1 düzeltmesi hazırlıkta)</td>
-          <td><strong>Canlı Zenodo ön-baskısı</strong> (<code>24698061</code>) · hedef: arXiv <code>math.NT</code> / JIS</td>
+          <td>Dalga 1 · 6 s.</td>
+          <td><code>3·2^n + 1</code> Asallarında 2'nin Çarpımsal Mertebesi ve Fermat Bölen İndirgemeleri (<code>v1.1</code>, <code>N-0031</code> düzeltmesi)</td>
+          <td><strong>Canlı Zenodo v1.1 ön-baskısı</strong> (<code>25795660</code>) · hedef: arXiv <code>math.NT</code> / JIS</td>
         </tr>
         <tr>
           <td><code>TN-1</code></td>
@@ -451,9 +456,9 @@
         </tr>
         <tr>
           <td><code>P6</code></td>
-          <td>Dalga 1 · 4 s.</td>
-          <td>Ayrık Faz Grameri, <code>G_444 = H_37 □ P_12</code> Holon Prizması ve 3.749 Modüllü Koşullu Sıfır-Model Denetimi</td>
-          <td><strong>Canlı Zenodo ön-baskısı</strong> (<code>24727007</code>) · hedef: AJC / arXiv <code>math.CO</code></td>
+          <td>Dalga 1 · 5 s.</td>
+          <td>Ayrık Faz Grameri, <code>G_444 = H_37 □ P_12</code> Holon Prizması ve 3.749 Modüllü Koşullu Sıfır-Model Denetimi (<code>v1.1</code>)</td>
+          <td><strong>Canlı Zenodo v1.1 ön-baskısı</strong> (<code>25795666</code>) · hedef: AJC / arXiv <code>math.CO</code></td>
         </tr>
         <tr>
           <td><code>M1</code></td>
